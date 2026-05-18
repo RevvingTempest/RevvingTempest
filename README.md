@@ -1,115 +1,110 @@
 # Rene Tejon | Professor Tejon, MS
 
-**Assistant Professor, Computer Information Technology**  
-**Broward College, South Campus**
+**Assistant Professor, Computer Information Technology | Broward College — South Campus**  
+Pembroke Pines, Florida
 
-**Adjunct Professor**  
-**Miami Dade College, Padron Campus**
+*Adjunct Professor | Miami Dade College — Padron Campus*  
+Miami, Florida
 
 ---
 
 ## About Me
 
-I am a Computer Information Technology professor committed to building learning environments where students do not just study technology, they use it.
+I am a Computer Information Technology professor committed to building learning environments where students don't just study technology — they use it. My approach centers on guided lab work, live demonstrations, and practical implementation across virtualized environments, giving students exposure to the kinds of tools and workflows they'll encounter in the field.
 
-My teaching approach centers on guided lab work, live demonstrations, practical implementation, and adaptability. I work to make complex technology topics accessible by breaking them into manageable steps, using clear examples, and adjusting my teaching methods to meet students where they are.
+I teach across both in-person and fully online modalities, adapting my methods to meet students where they are. In the classroom, I lead students through hands-on labs using virtual environments, walking through configurations live and having students follow along in real time. Online, I design structured, self-paced experiences using platforms like UCertify, Cengage, and Pearson, supplemented with my own instructional materials.
 
-I teach across both in-person and fully online modalities. In the classroom, I lead students through hands-on labs using virtualized environments, walking through configurations live and having students follow along in real time. Online, I design structured, self-paced learning experiences using platforms such as UCertify, learning management systems, technical exercises, and guided assignments.
+As an alumnus of Broward College and Nova Southeastern University, I bring both academic foundation and real-world perspective to my courses. I hold CompTIA certifications in **A+, Network+, Security+, and Project+**, along with teaching certifications through **ACUE** and **Quality Matters** — reflecting my commitment to instructional quality in both technical content and pedagogy.
 
-My goal is to help students build practical skills, technical confidence, and the problem-solving habits needed for academic success, certification preparation, and career readiness.
+Beyond infrastructure, I have meaningful experience in **Python programming**, **SQL database design**, and **data science** — including hands-on work with **pandas** and **scikit-learn**. During my graduate studies at Nova Southeastern University I completed coursework in **machine learning**, applying model training and evaluation techniques in Python. I teach foundational Python and database concepts at the college level and am working toward bringing data science applications into future coursework.
 
----
-
-## Purpose of This GitHub
-
-This GitHub profile serves as an academic technology portfolio, technical resource hub, and documentation space for my work in technology education.
-
-I use this space to organize instructional examples, technical notes, lab demonstrations, student-friendly explanations, and applied projects connected to computer information technology, cybersecurity, networking, cloud computing, Python programming, and data analytics.
-
-My goal is to build a collection of resources that reflects how I teach: clearly, practically, and with a focus on helping students move from understanding concepts to applying them with confidence.
-
----
-
-## Teaching and Technical Focus Areas
-
-- Computer Information Technology
-- Cybersecurity fundamentals
-- Network infrastructure
-- Cloud computing concepts
-- Python programming
-- IT support and troubleshooting
-- Virtualization and lab environments
-- Data analytics fundamentals
-- Technical documentation
-- Student-centered technology instruction
-- Workforce-ready technology skills
+I stay current by doing the work myself. I am actively pursuing my **RHCSA certification**, running Rocky Linux in a virtualized environment, and building the skills I expect my students to develop. I believe a professor in a technical field has an obligation to practice the craft — not just teach it.
 
 ---
 
 ## Teaching Philosophy
 
-I believe technical education should be clear, practical, accessible, and adaptable.
+My philosophy is straightforward: take complex concepts and make them accessible. Too often, students are taught *what* to do without being shown *why* it works or *how* it connects to the real world. I focus on breaking down difficult topics step by step, demonstrating concepts live, and adjusting my approach when a student needs a different path to understanding.
 
-Students learn best when complex topics are explained clearly, demonstrated step by step, and reinforced through hands-on practice. I also believe effective teaching requires flexibility. Not every student learns the same way, so I adjust my explanations, examples, pacing, and teaching strategies when students need a different path to understanding.
-
-My approach is built around helping students move beyond memorization. I want students to understand what they are doing, why it matters, how it works, and how to apply it in realistic technical situations.
-
-Whether I am teaching Python, networking, cybersecurity, cloud computing, or general computer technology, my goal is to help students build confidence, independence, and practical problem-solving skills.
+I want students to move beyond memorization toward genuine mastery — building the confidence, independence, and problem-solving skills that prepare them for certification exams, technical careers, and lifelong learning in a field that never stops changing.
 
 ---
 
-## What You Will Find Here
+## Purpose of This GitHub
 
-This GitHub profile includes resources and projects related to teaching, learning, and applied technology.
+This profile serves as both a **teaching portfolio** and a **learning resource**. Faculty and colleagues will find documentation of my instructional approach, technical depth, and professional development. Students will find labs, scripts, examples, and explanations designed around the same principle I bring to the classroom: understanding over memorization, application over theory.
 
-You may find repositories focused on:
-
-- Python programming examples
-- Cybersecurity learning activities
-- Networking concepts and demonstrations
-- Cloud and virtualization exercises
-- Data analytics examples
-- Technical notes and documentation
-- Classroom demonstrations
-- Student-friendly explanations of IT concepts
-- Curriculum support materials
-- Projects connected to technical education and student success
-
-Over time, this profile will continue to grow as a collection of instructional resources, demonstrations, and applied technical work.
+This repository will continue to grow across the following domains: **networking, cybersecurity, Linux, cloud computing, Python programming, database design, and IT infrastructure**. Everything here is built with one goal — helping people learn technology by actually working with it.
 
 ---
 
-## Professional Interests
+## Courses I Teach
 
-I am especially interested in the intersection of technology education, student success, and workforce readiness.
+### Hardware & Support
+- A+ Computer Essentials & Support
+- A+ Computer Hardware
+- A+ Comprehensive
+- Tech+
 
-My current areas of interest include:
+### Networking
+- Networking Technologies (Network+)
 
-- Cybersecurity education
-- Python instruction
-- Cloud and network infrastructure
-- Virtualized lab environments
-- Data analytics
-- AI-assisted learning and technical education
-- Student career readiness
-- Applied technology curriculum development
-- Clear technical documentation
-- Practical lab-based instruction
+### Security
+- Security+
+- Cybersecurity Fundamentals
+
+### Cloud & Virtualization
+- Cloud+
+- Cloud Essentials
+
+### Operating Systems & Linux
+- Linux+
+- Computer Literacy & Operating Systems
+
+### Programming & Databases
+- Introduction to Programming
+- Introduction to Python Programming
+- Database Concepts & Design
 
 ---
 
-## Professional Engagement
+## Tools & Technologies
 
-In addition to classroom instruction, I value professional service, collaboration, and continuous growth as an educator.
-
-My work includes participation in professional learning communities, curriculum development, committee-related service, instructional improvement, and ongoing engagement with emerging technologies that can support student learning.
-
-I see teaching as both an instructional role and a professional responsibility. Strong technology education requires clear communication, thoughtful course design, practical resources, collaboration with colleagues, and a commitment to helping students prepare for academic and professional expectations.
+| Category | Tools |
+|---|---|
+| Virtualization & OS | VMware Fusion Pro, Rocky Linux, Hyper-V, Windows Server |
+| Networking & Security | Next-generation firewall (ACLs, segmentation), Dedicated reverse proxy host (Nginx, UFW, fail2ban), Managed switch, VLAN configuration |
+| NAS & Storage | Synology NAS — link aggregation, storage management, reverse proxy, Active Backup |
+| Programming & Data | Python, pandas, scikit-learn, MySQL Workbench |
+| Diagramming | Lucidchart |
+| LMS | Canvas, D2L Brightspace |
+| Courseware | UCertify, Cengage, Pearson |
+| Productivity | Microsoft 365, Obsidian |
 
 ---
 
-## Connect With Me
+## Certifications
 
-I welcome professional connections related to technology education, cybersecurity, IT instruction, curriculum development, and student success.
+### Active
+- CompTIA A+
+- CompTIA Network+
+- CompTIA Security+
+- CompTIA Project+
+- ACUE — Association of College and University Educators
+- Quality Matters — Online & In-Person Teaching Certification
 
-- [LinkedIn](https://www.linkedin.com/in/rene-tejon/)
+### In Progress
+- **RHCSA** — Red Hat Certified System Administrator
+
+---
+
+## Connect
+
+| Platform | Link |
+|---|---|
+| LinkedIn | [linkedin.com/in/rene-tejon](https://linkedin.com/in/rene-tejon) |
+| YouTube | *Coming soon* |
+
+---
+
+*This repository is actively maintained. Labs, scripts, and course materials are added on an ongoing basis.*
