@@ -22,7 +22,7 @@ My goal is to help students build practical skills, technical confidence, and th
 
 ## Purpose of This GitHub
 
-This GitHub profile serves as a professional teaching portfolio, technical resource hub, and documentation space for my work in technology education.
+This GitHub profile serves as an academic technology portfolio, technical resource hub, and documentation space for my work in technology education.
 
 I use this space to organize instructional examples, technical notes, lab demonstrations, student-friendly explanations, and applied projects connected to computer information technology, cybersecurity, networking, cloud computing, Python programming, and data analytics.
 
@@ -104,7 +104,7 @@ In addition to classroom instruction, I value professional service, collaboratio
 
 My work includes participation in professional learning communities, curriculum development, committee-related service, instructional improvement, and ongoing engagement with emerging technologies that can support student learning.
 
-I see teaching as both an instructional role and a professional responsibility. Strong technology education requires clear communication, thoughtful course design, practical resources, and a commitment to helping students prepare for the expectations of academic and professional environments.
+I see teaching as both an instructional role and a professional responsibility. Strong technology education requires clear communication, thoughtful course design, practical resources, collaboration with colleagues, and a commitment to helping students prepare for academic and professional expectations.
 
 ---
 
